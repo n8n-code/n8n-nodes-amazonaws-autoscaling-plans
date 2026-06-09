@@ -8,7 +8,7 @@ import type {
 export class AmazonawsAutoscalingPlansApi implements ICredentialType {
 	name = 'N8nDevAmazonawsAutoscalingPlansApi';
 
-	displayName = 'amazonaws-autoscaling-plans API';
+	displayName = 'Amazonaws Autoscaling Plans API';
 
 	icon: Icon = { light: 'file:../nodes/AmazonawsAutoscalingPlans/amazonaws-autoscaling-plans.png', dark: 'file:../nodes/AmazonawsAutoscalingPlans/amazonaws-autoscaling-plans.dark.png' };
 
@@ -22,7 +22,7 @@ export class AmazonawsAutoscalingPlansApi implements ICredentialType {
 			default: '',
 			required: true,
 			placeholder: 'http://autoscaling-plans.us-east-1.amazonaws.com',
-			description: 'The base URL of your amazonaws-autoscaling-plans API server',
+			description: 'The base URL of your Amazonaws Autoscaling Plans API server',
 		},
 		{
 			displayName: 'API Key',

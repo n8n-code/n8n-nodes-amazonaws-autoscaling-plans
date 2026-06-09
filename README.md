@@ -53,9 +53,17 @@ That's it. No configuration files. No code. It just works.
 
 ## Resources
 
-| Resource | Operations |
-|----------|------------|
-| Default | Post create scaling plan, Post delete scaling plan, Post describe scaling plan resources, Post describe scaling plans, Post get scaling plan resource forecast data, Post update scaling plan |
+<details>
+<summary><b>Default</b> (6 operations)</summary>
+
+- Post Create Scaling Plan
+- Post Delete Scaling Plan
+- Post Describe Scaling Plan Resources
+- Post Describe Scaling Plans
+- Post Get Scaling Plan Resource Forecast Data
+- Post Update Scaling Plan
+
+</details>
 
 ---
 

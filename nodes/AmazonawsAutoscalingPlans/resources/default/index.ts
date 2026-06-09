@@ -893,7 +893,7 @@ export const defaultDescription: INodeProperties[] = [
 		},
 		{
 			"required": true,
-			"displayName": "Resource Id",
+			"displayName": "Resource ID",
 			"name": "ResourceId",
 			"type": "string",
 			"default": "",

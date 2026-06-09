@@ -3,14 +3,14 @@ import { defaultDescription } from './resources/default';
 
 export class AmazonawsAutoscalingPlans implements INodeType {
 	description: INodeTypeDescription = {
-		displayName: 'amazonaws-autoscaling-plans',
+		displayName: 'Amazonaws Autoscaling Plans',
 		name: 'N8nDevAmazonawsAutoscalingPlans',
 		icon: { light: 'file:./amazonaws-autoscaling-plans.png', dark: 'file:./amazonaws-autoscaling-plans.dark.png' },
 		group: ['input'],
 		version: 1,
 		subtitle: '={{\$parameter["operation"] + ": " + \$parameter["resource"]}}',
-		description: 'AWS Auto Scaling Use AWS Auto Scaling to create scaling plans for your applications to automatically scale your scalable AWS resources. API Summary Y..',
-		defaults: { name: 'amazonaws-autoscaling-plans' },
+		description: 'AWS Auto Scaling creates scaling plans to automatically scale scalable AWS resources.',
+		defaults: { name: 'Amazonaws Autoscaling Plans' },
 		usableAsTool: true,
 		inputs: [NodeConnectionTypes.Main],
 		outputs: [NodeConnectionTypes.Main],
